@@ -49,12 +49,13 @@ Gosto de transformar problemas de negócio em soluções simples, testáveis e �
 
 ### [Eazyp](https://github.com/AlexandreJuniork1/Eazyp)
 
-Assistente de desktop para Windows que vai otimizar prompts, representado por uma raposa arqueira. Em desenvolvimento.
+Uma raposa na tela do Windows que transforma um pedido simples ("faz um post pro instagram") em um prompt claro para a IA.
 
-- aplicativo desktop com Tauri 2, React e TypeScript;
-- API em NestJS e serviço de IA em Python com FastAPI;
-- Docker Compose, testes automatizados e GitHub Actions;
-- planejado: mascote flutuante, integração com OpenAI e Anthropic e histórico.
+- aplicativo desktop com Tauri 2, Rust, React e TypeScript;
+- integração com Google Gemini (plano gratuito), OpenAI e Anthropic, com a chave guardada no Windows;
+- resposta estruturada em JSON, nova tentativa quando o provedor falha e instruções baseadas em pesquisa com fontes;
+- testes em Vitest e Rust, GitHub Actions e instalador para Windows;
+- em desenvolvimento: histórico e atalho de teclado.
 
 ### [JobLens AI](https://github.com/AlexandreJuniork1/joblens-ai)
 
