@@ -45,7 +45,16 @@ Gosto de transformar problemas de negócio em soluções simples, testáveis e �
 
 </div>
 
-## Projeto em destaque
+## Projetos em destaque
+
+### [Eazyp](https://github.com/AlexandreJuniork1/Eazyp)
+
+Assistente de desktop para Windows que vai otimizar prompts, representado por uma raposa arqueira. Em desenvolvimento.
+
+- aplicativo desktop com Tauri 2, React e TypeScript;
+- API em NestJS e serviço de IA em Python com FastAPI;
+- Docker Compose, testes automatizados e GitHub Actions;
+- planejado: mascote flutuante, integração com OpenAI e Anthropic e histórico.
 
 ### [JobLens AI](https://github.com/AlexandreJuniork1/joblens-ai)
 
