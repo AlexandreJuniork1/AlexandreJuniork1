@@ -51,6 +51,7 @@ Gosto de transformar problemas de negócio em soluções simples, testáveis e �
 
 Uma raposa na tela do Windows que transforma um pedido simples ("faz um post pro instagram") em um prompt claro para a IA.
 
+- só um campo transparente na tela, que acompanha a raposa ([baixar para Windows](https://github.com/AlexandreJuniork1/Eazyp/releases/latest));
 - aplicativo desktop com Tauri 2, Rust, React e TypeScript;
 - integração com Google Gemini (plano gratuito), OpenAI e Anthropic, com a chave guardada no Windows;
 - resposta estruturada em JSON, nova tentativa quando o provedor falha e instruções baseadas em pesquisa com fontes;
