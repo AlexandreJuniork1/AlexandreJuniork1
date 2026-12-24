@@ -71,6 +71,15 @@ Analisador de vagas com IA local que compara uma descrição de vaga com um perf
 - arquitetura preparada para RAG, pgvector e n8n;
 - execução gratuita e sem chave de API.
 
+### [Walking](https://github.com/AlexandreJuniork1/Walking)
+
+Um projetinho pessoal: jogo 3D em primeira pessoa para passear por Belo Horizonte, direto no navegador ([ver o trailer](https://github.com/AlexandreJuniork1/Walking#-trailer)).
+
+- JavaScript puro com three.js, sem instalação: é só abrir;
+- ruas e relevo reais do Cabana e do Vista Alegre;
+- nome e aparência dos personagens à escolha de quem joga;
+- mais de 200 personagens dublados, carro, ônibus e 11 minigames.
+
 ## Objetivo
 
 Construir aplicações de IA confiáveis, documentadas e conectadas a problemas reais de negócio.
