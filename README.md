@@ -40,12 +40,26 @@ Gosto de transformar problemas de negócio em soluções simples, testáveis e �
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
 
 </div>
 
 ## Projetos em destaque
+
+### [Busca Ambiental](https://github.com/AlexandreJuniork1/busca-ambiental)
+
+Busca em laudos e licenças ambientais fictícios que mostra o trecho, a página e o motivo de cada resultado ([abrir o site](https://busca-ambiental.netlify.app)).
+
+- busca em português com Elasticsearch, que aceita erro de digitação;
+- API REST em Node.js e tela em JavaScript puro;
+- análise de laudos com aprovação, devolução e histórico em SQL;
+- leitura de PDF em Python e sugestão de assunto com IA local (Ollama);
+- 48 testes automáticos, no GitHub Actions a cada envio;
+- [livro do projeto](https://github.com/AlexandreJuniork1/busca-ambiental/blob/main/LIVRO.md), com as decisões do começo ao fim.
 
 ### [Eazyp](https://github.com/AlexandreJuniork1/Eazyp)
 
