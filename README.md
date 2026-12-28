@@ -50,6 +50,16 @@ Gosto de transformar problemas de negócio em soluções simples, testáveis e �
 
 ## Projetos em destaque
 
+### [Desmonta Notebook](https://github.com/AlexandreJuniork1/desmonta-notebook)
+
+Mostra em 3D como tirar cada peça do notebook e montar de volta, um passo por tela ([abrir o site](https://desmonta-notebook.netlify.app)). Nasceu quando a ventoinha do meu parou de responder e eu precisei abri-lo.
+
+- 13 peças do Dell Inspiron 15 3576, com cada parafuso, presilha e cabo;
+- JavaScript puro com three.js, no computador e no celular;
+- cada notebook fica em uma pasta separada, com guia e exemplo para copiar;
+- teste automático dos modelos no GitHub Actions a cada envio;
+- aberto a contribuições: [peça ou adicione o seu modelo](https://github.com/AlexandreJuniork1/desmonta-notebook#ajude-a-crescer).
+
 ### [Busca Ambiental](https://github.com/AlexandreJuniork1/busca-ambiental)
 
 Busca em laudos e licenças ambientais fictícios que mostra o trecho, a página e o motivo de cada resultado ([abrir o site](https://busca-ambiental.netlify.app)).
