@@ -2,7 +2,7 @@
 
 # Alexandre Junior
 
-### AI Engineer em formação | RAG, LLMs, Python e automações inteligentes
+### AI Engineer e Desenvolvedor Pleno | RAG, LLMs, Python e automações inteligentes
 
 Construindo sistemas que conectam software, dados e inteligência artificial para resolver problemas reais.
 
