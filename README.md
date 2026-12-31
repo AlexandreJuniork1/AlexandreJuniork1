@@ -6,13 +6,12 @@
   <a href="mailto:alexandrejuniork1@gmail.com"><img src="https://img.shields.io/badge/E--mail-0C1D3A?style=for-the-badge" alt="E-mail"></a>
 </p>
 
-Sou desenvolvedor de software pleno em Belo Horizonte. No back-end, desenvolvo sistemas financeiros, integrações e aplicações com inteligência artificial.
+Sou desenvolvedor de software pleno em Belo Horizonte. No back-end, desenvolvo sistemas financeiros, integrações e aplicações com inteligência artificial. Uso IA todo dia: ela acelera, mas quem confere sou eu.
 
 ## O que já fiz no trabalho
 
 O código é privado, mas dá para contar:
 
-- **Internet banking:** transferência, pagamento, empréstimo e extrato, com validação de saldo, horário e aprovação.
 - **Integrações:** APIs REST, assinatura eletrônica, crédito consignado e outros serviços de terceiros.
 - **Banco de dados:** consultas lentas que ganharam velocidade e migração de dados entre bancos.
 - **Sistema legado:** módulos antigos refeitos com regras separadas e testes automatizados.
@@ -41,7 +40,7 @@ O código é privado, mas dá para contar:
     <td width="50%" valign="top">
       <a href="https://github.com/AlexandreJuniork1/joblens-ai"><img src="imagens/joblens.png" alt="Tela do JobLens AI"></a>
       <h3>JobLens AI</h3>
-      Compara vaga e perfil com regras que dá para conferir. A IA local só explica o resultado. São 28 acertos em 30 casos fictícios, que eu escrevi e usei para ajustar as regras.<br><br>
+      Compara vaga e perfil com regras que dá para conferir. A IA local só explica o resultado. As regras acertam 28 de 30 casos fictícios, que eu escrevi e usei para ajustá-las.<br><br>
       <code>Python</code> <code>FastAPI</code> <code>RAG</code> <code>LLM</code> <code>MCP</code><br><br>
       <a href="https://github.com/AlexandreJuniork1/joblens-ai">Código</a>
     </td>
