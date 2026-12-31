@@ -1,4 +1,4 @@
-<a href="https://alexandrejunior.netlify.app"><img src="imagens/capa.png" alt="Alexandre Júnior, desenvolvedor de software pleno. Sistemas financeiros, integrações e IA aplicada." width="100%"></a>
+<a href="https://alexandrejunior.netlify.app"><img src="imagens/capa.png" alt="Alexandre Júnior, desenvolvedor de software pleno. Sistemas, integrações e IA aplicada." width="100%"></a>
 
 <p align="center">
   <a href="https://alexandrejunior.netlify.app"><img src="https://img.shields.io/badge/Portf%C3%B3lio-1A62D6?style=for-the-badge" alt="Portfólio"></a>
