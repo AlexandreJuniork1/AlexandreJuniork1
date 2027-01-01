@@ -58,6 +58,6 @@ Também fiz os sites da [Vivi Recheios](https://vivirecheios.netlify.app), de bo
 
 ## Tecnologias
 
-**No trabalho:** Harbour/xHarbour, PHP, Laravel, Vue.js, SQL (MySQL e MariaDB), Python, APIs REST, AWS, Git e Azure DevOps.
+**No trabalho:** SQL (MySQL, MariaDB, PostgreSQL e Oracle), APIs REST, Python, PHP, Laravel, Vue.js, AWS, Zabbix, Git, Azure DevOps e xHarbour.
 
 **Nos projetos:** Node.js, TypeScript, React, Python, FastAPI, Rust, Elasticsearch, Docker, RAG, MCP e Ollama.
