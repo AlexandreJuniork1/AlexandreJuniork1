@@ -13,7 +13,7 @@ Sou desenvolvedor de software pleno em Belo Horizonte. No back-end, desenvolvo s
 O código é privado, mas dá para contar:
 
 - **Integrações:** APIs REST, assinatura eletrônica, crédito consignado e outros serviços de terceiros.
-- **Banco de dados:** consultas lentas que ganharam velocidade e migração de dados entre bancos.
+- **Banco de dados:** consultas que passaram a ir direto ao dado certo, várias buscas reunidas em uma e migração de dados com PostgreSQL.
 - **Sistema legado:** módulos antigos refeitos com regras separadas e testes automatizados.
 - **Auditoria:** registro de quem mudou o quê, com o antes e o depois.
 
